@@ -1,19 +1,25 @@
-# Portfólio Profissional - Economia & Negócios 
+# Portfólio Profissional — Dayse Monteiro
 
-Portfólio pessoal de alta performance, minimalista e responsivo, desenvolvido com **Astro**, **Tailwind CSS** e **TypeScript**, com foco em análise de dados, economia, negócios e design de interfaces.
+Portfólio existente aprimorado com Astro 4, Tailwind CSS 3 e TypeScript, mantendo a identidade escura e os detalhes em índigo.
 
-## ✨ Funcionalidades
+## Executar localmente
 
-- [x] Design sofisticado em modo escuro com acentos em lilás/roxo profissional.
-- [x] Layout responsivo *mobile-first*.
-- [x] Otimizado para SEO e acessibilidade.
-- [x] Estrutura modular e tipada com TypeScript.
-- [x] Fácil customização através de um ficheiro central de configuração (`SITE_CONTENT`).
+```sh
+npm install
+npm run dev
+npm run build
+```
 
-## 🚀 Como Executar o Projeto Localmente
+A página inicial é `src/pages/index.astro`; os cinco estudos de caso são gerados por `src/pages/cases/[slug].astro`, usando `src/config/cases.ts`. Os materiais originais ficam em `public/cases/`.
 
-Clone este repositório para a sua máquina local utilizando o Git:
+## Publicação
 
-```bash
-git clone [https://github.com/dayyyse-Monteiro/portfolio-daysemonteiro.git](https://github.com/dayyyse-Monteiro/portfolio-daysemonteiro.git)
-cd portfolio-daysemonteiro
+Atualize os arquivos no repositório original e teste a implantação de prévia na Vercel antes de incorporar à branch main. Não substitua o projeto ou domínio.
+
+## Pontos a revisar
+
+- A instalação de dependências não pôde ser testada neste ambiente por falha de DNS no registro npm. Execute `npm install` e `npm run build` antes da publicação.
+- Os cases de Movvi e Conecta Educação SLZ são resumos iniciais, sem interfaces originais ou links de protótipos.
+- Confirme as contribuições individuais em projetos de equipe, a autorização para publicar os materiais e os links públicos do Figma.
+- Os resultados simulados do Ponto de Sabores e as etapas pendentes de validação estão identificados.
+- A configuração atual usa a integração oficial Tailwind 3. Alguns componentes legados não são utilizados pelas páginas atuais e foram preservados.
